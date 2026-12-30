@@ -1,0 +1,36 @@
+[package]
+name = "bvh-canon"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Strict Biovision Hierarchy parser with a byte-canonical form and a SHA-256 digest, so that two independent readers can agree on the identity of a motion file."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/bvh-canon"
+homepage = "https://crates.io/crates/bvh-canon"
+documentation = "https://docs.rs/bvh-canon"
+readme = "README.md"
+keywords = ["bvh", "animation", "canonical", "digest", "mocap"]
+categories = ["no-std", "game-development", "algorithms", "cryptography"]
+
+[lib]
+name = "bvh_canon"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bvh-canon"
+path = "src/bin/bvh-canon.rs"
+
+[features]
+default = []
+# implements std::error::Error for the error type
+std = []
+
+[dependencies]
+
+[dev-dependencies]
+
+[profile.test]
+opt-level = 2
+
+[profile.release]
+overflow-checks = true

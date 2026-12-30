@@ -1,0 +1,6 @@
+{
+  "digest": "8b53d144581de4ac45270941890a4b80970e61ef7c453f9eadb0e36f557fa1e4",
+  "fixture": "synthetic_minimal.bvh",
+  "sha256": "0e4ca8c736da9fdf3f4a662151c1c9a67944ffd678178bac27785b6c3cd591f6",
+  "tree_canonical": "{\"format\":\"bvh-canon/v1-tree\",\"tree\":{\"kind\":\"ROOT\",\"name\":\"Root\",\"offset\":[0,0,0],\"channels\":[\"Xposition\",\"Yposition\",\"Zposition\",\"Zrotation\",\"Xrotation\",\"Yrotation\"],\"children\":[{\"kind\":\"JOINT\",\"name\":\"Child\",\"offset\":[0,1,0],\"channels\":[\"Zrotation\",\"Xrotation\",\"Yrotation\"],\"children\":[{\"kind\":\"END\",\"offset\":[0,0,0.5]}]}]}}"
+}

@@ -1,0 +1,6 @@
+{
+  "digest": "04a330f3fcc20e6c0996d228542333dd7d0b6b6bb5c6ecb8a6a2614c66264bd0",
+  "fixture": "polysmelt_scale_channels.bvh",
+  "sha256": "41926d02e61d8726b20086dfb7b6a1ad31b617c95f5fccff8a511ee2c13548e0",
+  "tree_canonical": "{\"format\":\"bvh-canon/v1-tree\",\"tree\":{\"kind\":\"ROOT\",\"name\":\"Hips\",\"offset\":[0,90,0],\"channels\":[\"Xposition\",\"Yposition\",\"Zposition\",\"Zrotation\",\"Xrotation\",\"Yrotation\",\"Xscale\",\"Yscale\",\"Zscale\"],\"children\":[{\"kind\":\"JOINT\",\"name\":\"Spine\",\"offset\":[0,10,0],\"channels\":[\"Yscale\",\"Zrotation\",\"Xrotation\",\"Yrotation\"],\"children\":[{\"kind\":\"END\",\"offset\":[0,15,0]}]}]}}"
+}

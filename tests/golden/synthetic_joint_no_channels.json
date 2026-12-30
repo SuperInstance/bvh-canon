@@ -1,0 +1,6 @@
+{
+  "digest": "4daf115133957ff13eb9782c59993cd8dc5ae3800988ba9883126a49d7f2573d",
+  "fixture": "synthetic_joint_no_channels.bvh",
+  "sha256": "605a766831e4e02a3c5cb8f22082e18a9a0412311fc2d9b64da11627d7b4865e",
+  "tree_canonical": "{\"format\":\"bvh-canon/v1-tree\",\"tree\":{\"kind\":\"ROOT\",\"name\":\"Root\",\"offset\":[0,0,0],\"channels\":[\"Xposition\",\"Yposition\",\"Zposition\",\"Zrotation\",\"Xrotation\",\"Yrotation\"],\"children\":[{\"kind\":\"JOINT\",\"name\":\"Arm\",\"offset\":[0,5,0],\"channels\":[],\"children\":[{\"kind\":\"END\",\"offset\":[0,2,0]}]}]}}"
+}

@@ -1,0 +1,6 @@
+{
+  "digest": "267ef8f4b38c00aea4264a3fd00a03ab642439e67ee5c01aaf1cdd9b90751414",
+  "fixture": "synthetic_inch_scale.bvh",
+  "sha256": "c7245fdc7141402ccbe7068ace99d7d0b74c77ac25a574c5c231d095b87effb3",
+  "tree_canonical": "{\"format\":\"bvh-canon/v1-tree\",\"tree\":{\"kind\":\"ROOT\",\"name\":\"Root\",\"offset\":[0,0,0],\"channels\":[\"Xposition\",\"Yposition\",\"Zposition\",\"Zrotation\",\"Xrotation\",\"Yrotation\"],\"children\":[{\"kind\":\"JOINT\",\"name\":\"Pelvis\",\"offset\":[0,3.937,0],\"channels\":[\"Zrotation\",\"Xrotation\",\"Yrotation\"],\"children\":[{\"kind\":\"JOINT\",\"name\":\"Spine\",\"offset\":[0,4.7244,0],\"channels\":[\"Zrotation\",\"Xrotation\",\"Yrotation\"],\"children\":[]}]}]}}"
+}
