@@ -217,6 +217,13 @@ existing BVH parsers (`bvh_anim` 0.4.0 of 2019-05-02, `bvh_anim_parser`
 1.0.1, `baozi-format-bvh` 0.4.0) are not depended on, and the oracle
 does not use one: independence is the point of the lane.
 
+The crate was subsequently root-gated and published as **0.1.0** on
+crates.io. This packaging patch is **0.1.1**: it ships `LICENSE-MIT` and
+`LICENSE-APACHE` (Copyright (c) 2026 Casey DiGennaro / SuperInstance) and
+leaves the manifest license field `MIT OR Apache-2.0` unchanged. No
+behavior changed. Published 0.1.0 measured **33/33** tests on stable and
+on MSRV 1.70; this patch must match that count.
+
 ## 7. Open questions for L2 and L3
 
 **Which fields feed pose-band-cert (L2).** The canonical form carries
